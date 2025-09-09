@@ -1,0 +1,14 @@
+@import "tailwindcss";
+*{
+  font-family: "Libertinus Serif", serif;
+ 
+}
+
+header{
+  background-image: url('https://t4.ftcdn.net/jpg/03/61/86/91/360_F_361869194_7JGmIOSj2iUNi0AYoVhVyhKvaN6PkOah.jpg');
+  background-position: center;
+  background-attachment: fixed;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 40VW;
+}
